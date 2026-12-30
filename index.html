@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b1220">
+<meta name="description" content="JEE Pulse keeps JEE Main, JEE Advanced and JoSAA notices together in one calm, searchable dashboard.">
+<title>JEE Pulse — The Exam Desk</title>
+<link rel="icon" href="./icon.svg" type="image/svg+xml">
+<link rel="manifest" href="./manifest.webmanifest">
+<style>
+:root{color-scheme:dark;--bg:#0b1220;--panel:#111d2e;--panel2:#16243a;--line:#26364d;--text:#eff5ff;--muted:#9aabc2;--cyan:#63d6d0;--blue:#8fb6ff;--amber:#f5c879;--green:#79d8a8;--red:#ef8a8a}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 14% -10%,#1b3450 0,transparent 38%),var(--bg);color:var(--text);font:15px/1.55 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;min-height:100vh}
+a{color:inherit;text-decoration:none}button,input{font:inherit}.wrap{max-width:1140px;margin:auto;padding:0 26px}.top{height:76px;border-bottom:1px solid #ffffff12;display:flex;align-items:center;justify-content:space-between}.brand{display:flex;align-items:center;gap:12px;font-weight:850;letter-spacing:.1em}.brand img{width:38px;height:38px}.brand small{display:block;color:var(--muted);font-size:10px;letter-spacing:.22em;font-weight:650;margin-top:-4px}.top-actions{display:flex;align-items:center;gap:10px}.pill{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:999px;padding:8px 13px;color:var(--muted);font-size:12px}.dot{width:7px;height:7px;border-radius:100%;background:var(--green);box-shadow:0 0 12px #79d8a855}.button{border:1px solid #45617d;background:#1a2c43;color:var(--text);border-radius:10px;padding:9px 14px;cursor:pointer;font-weight:650;font-size:13px}.button:hover{border-color:var(--cyan);background:#203750}.button.primary{background:var(--cyan);color:#08202b;border-color:var(--cyan)}.hero{padding:56px 0 31px;display:grid;grid-template-columns:1.5fr .8fr;gap:32px;align-items:end}.eyebrow{color:var(--cyan);text-transform:uppercase;letter-spacing:.2em;font-size:11px;font-weight:800}.hero h1{font-size:clamp(34px,5vw,56px);line-height:1.04;letter-spacing:-.045em;margin:13px 0 15px;max-width:700px}.hero h1 span{color:var(--cyan)}.hero p{color:var(--muted);max-width:640px;margin:0;font-size:16px}.hero-card{border:1px solid var(--line);border-radius:16px;padding:18px;background:linear-gradient(145deg,#17283d,#101b2b);box-shadow:0 18px 50px #0002}.hero-card .big{font-size:26px;font-weight:800;letter-spacing:-.03em}.hero-card .sub{font-size:12px;color:var(--muted)}.hero-card .bar{height:4px;border-radius:10px;background:linear-gradient(90deg,var(--cyan),#8fb6ff);margin:14px 0 8px}.sources{display:grid;grid-template-columns:repeat(3,1fr);gap:13px;margin:4px 0 28px}.source{background:#111d2e;border:1px solid var(--line);border-radius:14px;padding:17px;display:flex;gap:13px;align-items:center;min-width:0;transition:.18s}.source:hover{transform:translateY(-2px);border-color:#52738d}.source-icon{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;font-weight:850;font-size:13px;flex:none;background:#203751;color:var(--cyan)}.source:nth-child(2) .source-icon{background:#342c4c;color:#c3a8ff}.source:nth-child(3) .source-icon{background:#3c3426;color:var(--amber)}.source strong{display:block;font-size:14px}.source small{display:block;color:var(--muted);font-size:11px;margin-top:2px}.source-status{margin-left:auto;align-self:flex-start;color:var(--muted);font-size:10px;white-space:nowrap}.section-head{display:flex;justify-content:space-between;align-items:end;gap:14px;margin:30px 0 14px}.section-head h2{font-size:22px;letter-spacing:-.025em;margin:0}.section-head p{margin:3px 0 0;color:var(--muted);font-size:12px}.tools{display:flex;gap:10px;align-items:center;margin:18px 0 14px}.search{flex:1;position:relative}.search input{width:100%;background:#101b2a;border:1px solid var(--line);border-radius:11px;padding:12px 14px 12px 40px;color:var(--text);outline:none}.search input:focus{border-color:var(--cyan)}.search:before{content:"⌕";position:absolute;left:14px;top:7px;font-size:23px;color:var(--muted)}.filters{display:flex;gap:7px;flex-wrap:wrap;margin:14px 0 18px}.filter{border:1px solid var(--line);background:transparent;color:var(--muted);border-radius:999px;padding:7px 12px;font-size:11px;cursor:pointer}.filter.active,.filter:hover{color:#071a24;background:var(--cyan);border-color:var(--cyan)}.feed{display:grid;gap:10px}.notice{border:1px solid var(--line);background:linear-gradient(120deg,#111d2e,#101a29);border-radius:13px;padding:16px 17px;display:grid;grid-template-columns:1fr auto;gap:15px;align-items:center}.notice:hover{border-color:#496b86}.notice-top{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:6px}.tag{font-size:10px;text-transform:uppercase;letter-spacing:.09em;font-weight:800;padding:4px 7px;border-radius:5px;background:#1e3548;color:var(--cyan)}.tag.amber{background:#403524;color:var(--amber)}.tag.purple{background:#342b4c;color:#c3a8ff}.tag.green{background:#1d3b35;color:var(--green)}.notice h3{margin:0;font-size:15px;line-height:1.4}.notice-meta{color:var(--muted);font-size:11px;margin-top:6px}.open-link{color:var(--cyan);font-weight:700;font-size:12px;white-space:nowrap}.empty{border:1px dashed #34465e;background:#101b2a;border-radius:15px;text-align:center;padding:42px 20px}.empty-icon{width:46px;height:46px;border-radius:14px;background:#1b3045;margin:0 auto 12px;display:grid;place-items:center;color:var(--cyan);font-size:22px}.empty h3{margin:0 0 5px}.empty p{margin:0 auto 16px;color:var(--muted);max-width:480px;font-size:13px}.empty-links{display:flex;justify-content:center;gap:9px;flex-wrap:wrap}.statusline{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap;color:var(--muted);font-size:11px;border-top:1px solid #ffffff12;margin-top:25px;padding:16px 0}.foot{padding:20px 0 34px;color:#71839b;font-size:11px}.foot a{color:#a9bfd4}.notice-count{color:var(--muted);font-size:11px}.hidden{display:none!important}@media(max-width:760px){.wrap{padding:0 16px}.top{height:66px}.hero{grid-template-columns:1fr;padding:38px 0 24px;gap:20px}.hero-card{max-width:100%}.sources{grid-template-columns:1fr;gap:8px}.source{padding:13px}.tools{align-items:stretch}.tools .button{white-space:nowrap}.notice{grid-template-columns:1fr;gap:8px}.open-link{justify-self:start}.section-head{align-items:start;flex-direction:column}.top-actions .pill{display:none}}@media(max-width:420px){.tools{flex-wrap:wrap}.search{flex-basis:100%}.tools .button{flex:1}.brand{font-size:13px}}
+</style>
+</head>
+<body>
+<header class="top wrap">
+  <a class="brand" href="./"><img src="./icon.svg" alt=""><span>JEE PULSE<small>THE EXAM DESK</small></span></a>
+  <div class="top-actions"><span class="pill"><i class="dot"></i> INDEPENDENT NOTICE TRACKER</span><button id="notifyBtn" class="button">Enable alerts</button><button id="installBtn" class="button primary hidden">Install app</button></div>
+</header>
+<main class="wrap">
+  <section class="hero">
+    <div><div class="eyebrow">One dashboard. Three exam portals.</div><h1>Stay ahead of every <span>JEE update.</span></h1><p>Important notices from JEE Main, JEE Advanced and JoSAA — collected in one clean, searchable place, so you spend less time checking portals.</p></div>
+    <div class="hero-card"><div class="eyebrow">NOTICE MONITOR</div><div class="big" id="monitorState">Connecting…</div><div class="sub" id="monitorSub">Checking the latest available feed</div><div class="bar"></div><div class="sub">Official-source links · best-effort monitoring · no registration required</div></div>
+  </section>
+  <section class="sources" aria-label="Official sources">
+    <a class="source" href="https://jeemain.nta.nic.in/" target="_blank" rel="noopener"><span class="source-icon">NTA</span><span><strong>JEE Main</strong><small>National Testing Agency</small></span><span class="source-status" id="s0">Checking</span></a>
+    <a class="source" href="https://jeeadv.ac.in/" target="_blank" rel="noopener"><span class="source-icon">IIT</span><span><strong>JEE Advanced</strong><small>Joint Admission Board</small></span><span class="source-status" id="s1">Checking</span></a>
+    <a class="source" href="https://josaa.nic.in/" target="_blank" rel="noopener"><span class="source-icon">JoSAA</span><span><strong>JoSAA</strong><small>Seat allocation & counselling</small></span><span class="source-status" id="s2">Checking</span></a>
+  </section>
+  <section>
+    <div class="section-head"><div><h2>Notice board</h2><p>Updates collected from official portals. Always verify the original notice.</p></div><span class="notice-count" id="count">0 notices</span></div>
+    <div class="tools"><div class="search"><input id="search" type="search" placeholder="Search notices, dates or keywords…" aria-label="Search notices"></div><button id="refreshBtn" class="button">↻ Refresh</button></div>
+    <div class="filters" id="filters">
+      <button class="filter active" data-filter="all">All updates</button><button class="filter" data-filter="application">Applications</button><button class="filter" data-filter="admit">Admit cards</button><button class="filter" data-filter="answer">Answer keys</button><button class="filter" data-filter="result">Results</button><button class="filter" data-filter="counselling">Counselling</button>
+    </div>
+    <div class="feed" id="feed"><div class="empty"><div class="empty-icon">⌁</div><h3>Loading the notice board</h3><p>Connecting to the latest saved JEE Pulse feed.</p></div></div>
+    <div class="statusline"><span id="updated">Last checked: not yet available</span><span>Feed refreshes approximately every 15 minutes</span></div>
+  </section>
+  <section class="section-head"><div><h2>Stay informed, not overwhelmed.</h2><p>Quick access to the three official exam portals.</p></div></section>
+  <div class="empty" style="padding:24px 20px"><p style="margin-bottom:13px">JEE Pulse is an independent student utility. It is not affiliated with NTA, any IIT, or JoSAA. It does not replace official announcements.</p><div class="empty-links"><a class="button" href="https://jeemain.nta.nic.in/" target="_blank" rel="noopener">NTA JEE Main ↗</a><a class="button" href="https://jeeadv.ac.in/" target="_blank" rel="noopener">JEE Advanced ↗</a><a class="button" href="https://josaa.nic.in/" target="_blank" rel="noopener">JoSAA ↗</a></div></div>
+</main>
+<footer class="wrap foot"><div class="statusline"><span>© <span id="year"></span> JEE Pulse</span><span><a href="./privacy.html">Privacy</a> · Built for students</span></div></footer>
+<script>
+(function(){
+'use strict';
+var feedData={items:[],sources:[],generatedAt:null};
+var activeFilter='all';
+var deferredInstall=null;
+var $=function(id){return document.getElementById(id);};
+var esc=function(s){return String(s||'').replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});};
+function category(title){
+ var t=(title||'').toLowerCase();
+ if(/admit|hall ticket|city intimation/.test(t))return 'admit';
+ if(/answer key|response sheet/.test(t))return 'answer';
+ if(/result|score card|rank card/.test(t))return 'result';
+ if(/counselling|counseling|seat allotment|choice filling|josaa|csab/.test(t))return 'counselling';
+ if(/registration|application|apply|correction/.test(t))return 'application';
+ return 'other';
+}
+function label(c){return {admit:'Admit card',answer:'Answer key',result:'Result',counselling:'Counselling',application:'Application',other:'Notice'}[c]||'Notice';}
+function dateText(v){if(!v)return 'Date not specified';var d=new Date(v);return isNaN(d.getTime())?'Date not specified':d.toLocaleDateString(undefined,{day:'numeric',month:'short',year:'numeric'});}
+function render(){
+ var query=$('search').value.trim().toLowerCase();
+ var items=(feedData.items||[]).filter(function(n){
+  var c=category(n.title);
+  var good=activeFilter==='all'||(activeFilter==='other'?c==='other':c===activeFilter);
+  var text=[n.title,n.source,n.url].join(' ').toLowerCase();
+  return good&&(!query||text.indexOf(query)>=0);
+ });
+ $('count').textContent=items.length+' notice'+(items.length===1?'':'s');
+ if(!items.length){
+  $('feed').innerHTML='<div class="empty"><div class="empty-icon">⌁</div><h3>'+(query||activeFilter!=='all'?'No matching notices':'No notices collected yet')+'</h3><p>'+(query||activeFilter!=='all'?'Try another search or category.':'The monitor has not collected a notice yet. Use the official portals below in the meantime; this board will fill when the scheduled feed check succeeds.')+'</p><div class="empty-links"><a class="button" href="https://jeemain.nta.nic.in/" target="_blank" rel="noopener">Open NTA ↗</a><a class="button" href="https://jeeadv.ac.in/" target="_blank" rel="noopener">Open JEE Advanced ↗</a><a class="button" href="https://josaa.nic.in/" target="_blank" rel="noopener">Open JoSAA ↗</a></div></div>';
+  return;
+ }
+ $('feed').innerHTML=items.map(function(n){
+  var c=category(n.title),cls=c==='answer'||c==='admit'?'amber':c==='counselling'?'purple':c==='result'?'green':'';
+  return '<article class="notice"><div><div class="notice-top"><span class="tag '+cls+'">'+label(c)+'</span><span class="tag">'+esc(n.source||'Official source')+'</span></div><h3>'+esc(n.title)+'</h3><div class="notice-meta">'+dateText(n.publishedAt||n.firstSeen)+'</div></div><a class="open-link" href="'+esc(n.url)+'" target="_blank" rel="noopener">View official notice ↗</a></article>';
+ }).join('');
+}
+function showSourceHealth(){
+ var sources=feedData.sources||[];
+ sources.forEach(function(s,i){
+  var el=$('s'+i);if(!el)return;
+  var ok=s.status==='ok';el.textContent=ok?'Online':s.status==='pending'?'Pending':'Unavailable';
+  el.style.color=ok?'#79d8a8':s.status==='pending'?'#9aabc2':'#ef8a8a';
+ });
+}
+async function loadFeed(showToast){
+ try{
+  var r=await fetch('./data/updates.json?v='+Date.now(),{cache:'no-store'});
+  if(!r.ok)throw new Error('HTTP '+r.status);
+  feedData=await r.json();render();showSourceHealth();
+  var when=feedData.generatedAt?new Date(feedData.generatedAt).toLocaleString():'not yet available';
+  $('updated').textContent='Last checked: '+when;
+  $('monitorState').textContent=(feedData.items||[]).length+' notices tracked';
+  $('monitorSub').textContent=feedData.generatedAt?'Last successful feed build: '+when:'Waiting for the first collector run';
+  if(showToast) $('monitorSub').textContent='Feed refreshed · '+when;
+ }catch(e){
+  $('monitorState').textContent='Feed unavailable';
+  $('monitorSub').textContent='Showing the last saved feed when available';
+  if(showToast)alert('Could not refresh the notice feed. Please try again later.');
+ }
+}
+$('search').addEventListener('input',render);
+$('filters').addEventListener('click',function(e){
+ var b=e.target.closest('button[data-filter]');if(!b)return;
+ activeFilter=b.dataset.filter;
+ document.querySelectorAll('.filter').forEach(function(x){x.classList.toggle('active',x===b);});
+ render();
+});
+$('refreshBtn').addEventListener('click',function(){loadFeed(true);});
+$('notifyBtn').addEventListener('click',async function(){
+ if(!('Notification' in window)){alert('This browser does not support notifications.');return;}
+ var p=await Notification.requestPermission();
+ $('notifyBtn').textContent=p==='granted'?'Alerts enabled':'Enable alerts';
+ if(p==='granted')new Notification('JEE Pulse alerts enabled',{body:'You can receive new-notice alerts while this app is active.'});
+});
+window.addEventListener('beforeinstallprompt',function(e){e.preventDefault();deferredInstall=e;$('installBtn').classList.remove('hidden');});
+$('installBtn').addEventListener('click',async function(){if(!deferredInstall)return;deferredInstall.prompt();await deferredInstall.userChoice;deferredInstall=null;$('installBtn').classList.add('hidden');});
+if('serviceWorker' in navigator){navigator.serviceWorker.register('./sw.js').catch(function(){});}
+$('year').textContent=new Date().getFullYear();
+loadFeed(false);
+setInterval(function(){loadFeed(false);},90000);
+document.addEventListener('visibilitychange',function(){if(!document.hidden)loadFeed(false);});
+})();
+</script>
+</body>
+</html>
