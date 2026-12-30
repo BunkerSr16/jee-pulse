@@ -1,0 +1,14 @@
+{
+  "id": "./",
+  "name": "JEE Pulse — The Exam Desk",
+  "short_name": "JEE Pulse",
+  "description": "JEE Main, JEE Advanced and JoSAA notice tracker",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b1220",
+  "theme_color": "#0b1220",
+  "icons": [
+    {"src": "./icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}
+  ]
+}
