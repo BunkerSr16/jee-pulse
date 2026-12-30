@@ -2,6 +2,8 @@
 
 A responsive, installable dashboard for public notices from JEE Main, JEE Advanced and JoSAA.
 
+GitHub Pages publishing source: GitHub Actions.
+
 ## Publish
 
 1. Make this repository public.
