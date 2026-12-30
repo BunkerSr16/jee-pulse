@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": null,
+  "sources": [
+    {"name": "JEE Main (NTA)", "url": "https://jeemain.nta.nic.in/", "status": "pending", "itemCount": 0, "checkedAt": null},
+    {"name": "JEE Advanced (IIT)", "url": "https://jeeadv.ac.in/", "status": "pending", "itemCount": 0, "checkedAt": null},
+    {"name": "JoSAA (counselling)", "url": "https://josaa.nic.in/", "status": "pending", "itemCount": 0, "checkedAt": null}
+  ],
+  "items": []
+}
