@@ -29,6 +29,12 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: '3.x'
+      - name: Restore the previously published feed
+        run: |
+          curl -fsSL https://bunkersr16.github.io/jee-pulse/data/updates.json -o "$RUNNER_TEMP/updates.json" \
+            && python -c 'import json,sys; json.load(open(sys.argv[1]))' "$RUNNER_TEMP/updates.json" \
+            && cp "$RUNNER_TEMP/updates.json" data/updates.json \
+            || echo "No previous feed; starting fresh"
       - name: Refresh official exam notices
         run: python scripts/update_feed.py
       - name: Configure GitHub Pages
